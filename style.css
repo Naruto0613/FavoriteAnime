@@ -1,0 +1,171 @@
+body {
+  margin: 0;
+  height: 100vh;
+  width: 100%;
+  background-color: black;
+  color: white;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial;
+}
+
+.parentdiv {
+  margin: 0;
+  padding: 0 16px 36px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+header {
+  width: 100%;
+  height: 120px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.parentofimgs {
+  margin: 0;
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.img {
+  position: relative;
+  width: 100%;
+  height: 420px;
+  background-image: url(./images/wall-0.jpg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  border-radius: 18px;
+  box-shadow: rgba(0, 0, 0, 0.9) 0px -30px 26px -18px inset;
+}
+
+.mainimgs {
+  margin: 0;
+  margin-left: 45px;
+  width: 100%;
+  height: 100vh;
+  gap: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-items: center;
+  align-items: center;
+}
+
+.mainimgs .imgs,
+.mainimgs .imgs1,
+.mainimgs .imgs2,
+.mainimgs .imgs3,
+.mainimgs .imgs4,
+.mainimgs .imgs5,
+.mainimgs .imgs6,
+.mainimgs .imgs7,
+.mainimgs .imgs8,
+.mainimgs .imgs9,
+.mainimgs .imgs10,
+.mainimgs .imgs11,
+.mainimgs .imgs12,
+.mainimgs .imgs13,
+.mainimgs .imgs14,
+.mainimgs .imgs15,
+.mainimgs .imgs16,
+.mainimgs .imgs17 {
+  position: relative;
+  width: 100%;
+  background-position: center;
+  background-size: cover;
+  border-radius: 12px;
+  box-shadow: rgba(0, 0, 0, 1.3) 0px -50px 36px -28px inset;
+  width: 220px;
+  height: 350px;
+  display: flex;
+  flex-wrap: wrap;
+  color: white;
+  font-size: 19px;
+  text-shadow: 0 0 10px black;
+  font-weight: 600;
+}
+
+.imgs {
+  background-image: url(./main/onepiece.jpg);
+}
+.imgs1 {
+  background-image: url(./main/myheroacademia.jpg);
+}
+.imgs2 {
+  background-image: url(./main/demonslayer.jpg);
+}
+.imgs3 {
+  background-image: url(./main/deathnote.jpg);
+}
+.imgs4 {
+  background-image: url(./main/naruto_.jpg);
+}
+.imgs5 {
+  background-image: url(./main/bleach.jpg);
+}
+.imgs6 {
+  background-image: url(./main/bluelock.jpg);
+}
+.imgs7 {
+  background-image: url(./main/chainsawman.jpg);
+}
+.imgs8 {
+  background-image: url(./main/jujutsukaisen.jpg);
+}
+.imgs9 {
+  background-image: url(./main/dragonz.jpg);
+}
+.imgs10 {
+  background-image: url(./main/attackontitan.jpg);
+}
+.imgs11 {
+  background-image: url(./main/spyxfamily.jpg);
+}
+.imgs12 {
+  background-image: url(./main/ragnacrimson.jpg);
+}
+.imgs13 {
+  background-image: url(./main/windbreaker.jpg);
+}
+.imgs14 {
+  background-image: url(./main/gachi.jpg);
+}
+.imgs15 {
+  background-image: url(./main/tokyoghoul.jpg);
+}
+.imgs16 {
+  background-image: url(./main/tokyo-revengers.jpg);
+}
+.imgs17 {
+  background-image: url(./main/hunterxhunter.jpg);
+}
+
+.imgs span,
+.imgs1 span,
+.imgs2 span,
+.imgs3 span,
+.imgs4 span,
+.imgs5 span,
+.imgs6 span,
+.imgs7 span,
+.imgs8 span,
+.imgs9 span,
+.imgs10 span,
+.imgs11 span,
+.imgs12 span,
+.imgs13 span,
+.imgs14 span,
+.imgs15 span,
+.imgs16 span,
+.imgs17 span {
+  position: absolute;
+  top: 300px;
+  left: 5px;
+}
